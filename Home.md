@@ -12,6 +12,12 @@
 4. Enter `(\w+)\n(\w+)\n(\w+)\n(\w+)` in Find
 5. Enter `$1,$2,$3` in Replace
 5. Click Replace All
+6. This will create the header row
+7. Enter `(R\d{3}\n[ \.\#\w]+)\n([^\d]+)` in Find
+5. Enter `$1$2` in Replace
+5. Click Replace All
+6. This will remove the word wrapping for long location names
+7. 
 5. Use the following regular expression to format the data for [carto.com](https://carto.com/)
 5. You can read more about [prepping and formatting data on their site](https://carto.com/learn/guides/intro/preparing-and-formatting-data/).
 6. 
