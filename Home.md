@@ -13,7 +13,7 @@
 5. Enter `$1,$2,$3` in Replace
 5. Click Replace All
 6. This will create the header row
-7. Enter `(R\d{3}\n[ \.\#\w]+)\n([^\d]+)` in Find
+7. Enter `(R\d{3}\n[' \.\#\w]+)\n([^\d]+)` in Find
 5. Enter `$1$2` in Replace
 5. Click Replace All
 6. This will remove the word wrapping for long location names
