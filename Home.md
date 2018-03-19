@@ -17,7 +17,17 @@
 5. Enter `$1$2` in Replace
 5. Click Replace All
 6. This will remove the word wrapping for long location names
-7. 
+7. Enter `(R\d{3})\n([' \.\#\-\w&]+)\n([\w& \.]+)\n([\w ]+)` in Find
+5. Enter `$1,$2,$3$4` in Replace
+5. Click Replace All
+6. This will convert the data into a csv format
+7. Save this file as `2018_FTL_Polling_Locations.csv`
+8. Open the `2018_FTL_Polling_Locations.csv` in spreadsheet editor (e.g. Libre Office Calc or Microsoft Excel)
+
+## Grabbing the geocodes
+
+1. Open the free [batch geocode tool](http://www.mapdevelopers.com/batch_geocode_tool.php).
+2.
 5. Use the following regular expression to format the data for [carto.com](https://carto.com/)
 5. You can read more about [prepping and formatting data on their site](https://carto.com/learn/guides/intro/preparing-and-formatting-data/).
 6. 
