@@ -27,7 +27,15 @@
 ## Grabbing the geocodes
 
 1. Open the free [batch geocode tool](http://www.mapdevelopers.com/batch_geocode_tool.php).
-2.
+2. Copy all of the addresses in the column from the spreadsheet editor
+3. Paste them into the form in the [batch geocode tool](http://www.mapdevelopers.com/batch_geocode_tool.php)
+4. Click Find Addresses
+5. Wait a minute or two
+6. Copy all the text from that field into a new file in your text editor
+7. `.*(26\.\d{4,6})[\t\s]+(-80.\d{4,6})`
+8. `$1,\t\t$2`
+
+
 5. Use the following regular expression to format the data for [carto.com](https://carto.com/)
 5. You can read more about [prepping and formatting data on their site](https://carto.com/learn/guides/intro/preparing-and-formatting-data/).
 6. 
