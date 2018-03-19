@@ -1,9 +1,14 @@
 # Mapping 2018 Fort Lauderdale Polling Locations
 
+## Setup
+
 1. Create an account on [carto.com](https://carto.com/)
 2. Install a text editor that supports regex find & replace (e.g. Notepad++, SublimeText, Visual Studio Code)
 2. Download the [spreadsheet from Fort Lauderdale's website](http://www.fortlauderdale.gov/home/showdocument?id=26903)
-3. Copy all of the text from the pdf into a text editor that supports regex find & replace
+
+## Formatting the Data
+
+1. Copy all of the text from the pdf into a text editor that supports regex find & replace
 4. Enter `(\w+)\n(\w+)\n(\w+)\n(\w+)` in Find
 5. Enter `$1,$2,$3` in Replace
 5. Click Replace All
