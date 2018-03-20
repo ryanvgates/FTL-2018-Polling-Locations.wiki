@@ -9,7 +9,8 @@
 ## Formatting the Data
 
 1. Copy all of the text from the pdf into a text editor that supports regex find & replace
-4. Open Find & Replace
+2. Remove the empty line at the top of the file
+4. Open Find & Replace (`Ctrl` + `H` in Sublime Text)
 3. Enter `(\w+)\n(\w+)\n(\w+)\n(\w+)` in Find
 5. Enter `$1,$2,$3` in Replace
 5. Click Replace All
@@ -19,6 +20,7 @@
 5. Enter `$1$2` in Replace
 5. Click Replace All
 6. This will remove the word wrapping for long location names
+7. Open Find & Replace
 7. Enter `(R\d{3})\n([' \.\#\-\w&]+)\n([\w& \.]+)\n([\w ]+)` in Find
 5. Enter `$1,$2,$3$4` in Replace
 5. Click Replace All
@@ -34,10 +36,27 @@
 4. Click Find Addresses
 5. Wait a minute or two
 6. Copy all the text from that field into a new file in your text editor
+7. Open Find & Replace
 7. Enter `.*(26\.\d{4,6})[\t\s]+(-80.\d{4,6})` in Find
-5. Enter `$1,\t\t$2` in Replace
+5. Enter `$1\t\t\t\t$2` in Replace
 5. Click Replace All
+6. Vertically Select all the latitudes (`Alt` + `Shift` + arrow keys in Sublime Text)
+7. Copy and Paste into the next column after the address on the spreadsheet
+8. Add a Heading for Latitude
+6. Vertically Select all the longitudes (`Alt` + `Shift` + arrow keys in Sublime Text)
+7. Copy and Paste into the next column after the address on the spreadsheet
+8. Add a Heading for Longitude
+9. Save the file in csv format
 
+## Upload to Carto
+
+1. Login to carto.com
+2. Click the `Your Datasets` link
+3. Click New Dataset
+4. Click Browse or drag and drop your file into the area
+5. Click Connect Dataset
+6. Notice carto has added and populated the `cartodb_id` and `the_geom` column
+7. Click Create Map
 
 
 5. Use the following regular expression to format the data for [carto.com](https://carto.com/)
