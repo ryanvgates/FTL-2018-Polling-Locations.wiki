@@ -40,6 +40,7 @@
 7. Enter `.*(26\.\d{4,6})[\t\s]+(-80.\d{4,6})` in Find
 5. Enter `$1\t\t\t\t$2` in Replace
 5. Click Replace All
+7. Don't merge latitude and longitude. Carto likes to do that.
 6. Vertically Select all the latitudes (`Alt` + `Shift` + arrow keys in Sublime Text)
 7. Copy and Paste into the next column after the address on the spreadsheet
 8. Add a Heading for Latitude
@@ -58,12 +59,18 @@
 6. Notice carto has added and populated the `cartodb_id` and `the_geom` column
 7. Click Create Map
 
+## Adding pop-ups
+
+1. Click the newly created map layer
+2. Click `POP-UP`
+3. Select Pop-up Dark
+4. Select `precinct`, `location` and `address`
+5. Click one of the dots (polling locations) to view the pop-up
 
 5. Use the following regular expression to format the data for [carto.com](https://carto.com/)
 5. You can read more about [prepping and formatting data on their site](https://carto.com/learn/guides/intro/preparing-and-formatting-data/).
-6. 
-7. http://www.mapdevelopers.com/batch_geocode_tool.php
-7. Don't merge latitude and longitude. Carto likes to do that.
+
+
 
 
 http://gis.fortlauderdale.gov/ElectionPollingPlaces/
