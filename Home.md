@@ -13,6 +13,7 @@
 5. Enter `$1,$2,$3` in Replace
 5. Click Replace All
 6. This will create the header row
+7. Open Find & Replace
 7. Enter `(R\d{3}\n[' \.\#\w]+)\n([^\d]+)` in Find
 5. Enter `$1$2` in Replace
 5. Click Replace All
@@ -32,8 +33,10 @@
 4. Click Find Addresses
 5. Wait a minute or two
 6. Copy all the text from that field into a new file in your text editor
-7. `.*(26\.\d{4,6})[\t\s]+(-80.\d{4,6})`
-8. `$1,\t\t$2`
+7. Enter `.*(26\.\d{4,6})[\t\s]+(-80.\d{4,6})` in Find
+5. Enter `$1,\t\t$2` in Replace
+5. Click Replace All
+
 
 
 5. Use the following regular expression to format the data for [carto.com](https://carto.com/)
