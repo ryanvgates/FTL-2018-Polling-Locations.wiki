@@ -6,7 +6,7 @@
 2. Install a text editor that supports regex find & replace (e.g. [Notepad++](https://notepad-plus-plus.org/download/v7.5.6.html), [SublimeText](https://www.sublimetext.com/3), [Visual Studio Code](https://code.visualstudio.com/Download))
 3. Open the [spreadsheet from Fort Lauderdale's website](http://www.fortlauderdale.gov/home/showdocument?id=26903)
 
-![test](../blob/master/images/Polling_Locations_Spreadsheet.png)
+![test](../../../blob/master/images/Polling_Locations_Spreadsheet.png)
 
 ## Formatting the Data
 
