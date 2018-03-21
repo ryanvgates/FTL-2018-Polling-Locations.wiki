@@ -67,9 +67,12 @@
 4. Select `precinct`, `location` and `address`
 5. Click one of the dots (polling locations) to view the pop-up
 
-5. Use the following regular expression to format the data for [carto.com](https://carto.com/)
-5. You can read more about [prepping and formatting data on their site](https://carto.com/learn/guides/intro/preparing-and-formatting-data/).
+## Add an outline of the city
+
+1. 
 
 
 # References
 1. [Fort Lauderdale GIS Election Polling Places](http://gis.fortlauderdale.gov/ElectionPollingPlaces/)
+2. [Carto: Prepping and Formatting Data](https://carto.com/learn/guides/intro/preparing-and-formatting-data/)
+3. [OpenData StackExchange: City boundary for Fort Lauderdale, Florida](https://opendata.stackexchange.com/q/12539/193)
