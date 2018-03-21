@@ -4,7 +4,7 @@
 
 1. Create an account on [carto.com](https://carto.com/)
 2. Install a text editor that supports regex find & replace (e.g. [Notepad++](https://notepad-plus-plus.org/download/v7.5.6.html), [SublimeText](https://www.sublimetext.com/3), [Visual Studio Code](https://code.visualstudio.com/Download))
-3. Download the [spreadsheet from Fort Lauderdale's website](http://www.fortlauderdale.gov/home/showdocument?id=26903)
+3. Open the [spreadsheet from Fort Lauderdale's website](http://www.fortlauderdale.gov/home/showdocument?id=26903)
 
 ## Formatting the Data
 
@@ -15,12 +15,12 @@
 5. Enter `$1,$2,$3` in Replace
 5. Click Replace All
 6. This will create the header row
-7. Open Find & Replace
+4. Open Find & Replace (`Ctrl` + `H` in Sublime Text)
 7. Enter `(R\d{3}\n[' \.\#\w]+)\n([^\d]+)` in Find
 5. Enter `$1$2` in Replace
 5. Click Replace All
 6. This will remove the word wrapping for long location names
-7. Open Find & Replace
+4. Open Find & Replace (`Ctrl` + `H` in Sublime Text)
 7. Enter `(R\d{3})\n([' \.\#\-\w&]+)\n([\w& \.]+)\n([\w ]+)` in Find
 5. Enter `$1,$2,$3$4` in Replace
 5. Click Replace All
@@ -47,15 +47,15 @@
 6. Vertically Select all the longitudes (`Alt` + `Shift` + arrow keys in Sublime Text)
 7. Copy and Paste into the next column after the address on the spreadsheet
 8. Add a Heading for Longitude
-9. Save the file in csv format
+9. Save the file in csv format as `2018_FTL_Polling_Locations.csv`
 
 ## Upload to Carto
 
-1. Login to carto.com
+1. Login to [carto.com](https://carto.com/)
 2. Click the `Your Datasets` link
-3. Click New Dataset
-4. Click Browse or drag and drop your file into the area
-5. Click Connect Dataset
+3. Click `New Dataset`
+4. Click `Browse` or drag and drop your file into the area
+5. Click `Connect Dataset`
 6. Notice carto has added and populated the `cartodb_id` and `the_geom` column
 7. Click Create Map
 
@@ -71,6 +71,5 @@
 5. You can read more about [prepping and formatting data on their site](https://carto.com/learn/guides/intro/preparing-and-formatting-data/).
 
 
-
-
-http://gis.fortlauderdale.gov/ElectionPollingPlaces/
+# References
+1. [Fort Lauderdale GIS Election Polling Places](http://gis.fortlauderdale.gov/ElectionPollingPlaces/)
