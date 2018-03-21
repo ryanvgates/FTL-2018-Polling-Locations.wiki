@@ -67,9 +67,34 @@
 4. Select `precinct`, `location` and `address`
 5. Click one of the dots (polling locations) to view the pop-up
 
-## Add an outline of the city
+## Add an outline of the cities
 
-1. 
+1. Go to [FGDL Metadata Explorer](https://www.fgdl.org/metadataexplorer/explorer.jsp)
+2. Click `Download` at the bottom
+3. Go to  [carto.com](https://carto.com/)
+4. Open the recently created map
+5. Click `+ Add New Layer`
+6. Click `Connect Dataset`
+4. Click `Browse` or drag and drop your file into the area
+8. Click `Add Layer`
+
+## Filter to only Fort Lauderdale
+
+1. Click the `par_citylm_2015_1` layer
+2. Click `Data`
+3. Click the toggle that says `Switch to SQL View`
+4. Add the where clause ` WHERE name='FORT LAUDERDALE'`
+5. Click `Apply`
+6. Click `Back`
+
+## Style the city shape on the map
+
+1. Click the `par_citylm_2015_1` layer
+2. Click `Style`
+3. Click `Color`
+4. Adjust the color and the transparency to see the polling places through the layer
+5. Click `Back`
+6. Done
 
 
 # References
