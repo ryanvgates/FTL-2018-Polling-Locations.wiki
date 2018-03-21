@@ -10,6 +10,8 @@
 
 ## Formatting the Data
 
+### Create CSV Headers
+
 1. Copy all of the text from the pdf into a text editor that supports regex find & replace
 2. Remove the empty line at the top of the file
 4. Open Find & Replace (`Ctrl` + `H` in Sublime Text)
@@ -19,19 +21,33 @@
 
 ![Create CSV Headers](../blob/master/images/Create_CSV_Headers.png?raw=true)
 
+### Eliminate word wrapping
+
 6. This will create the header row
 4. Open Find & Replace (`Ctrl` + `H` in Sublime Text)
 7. Enter `(R\d{3}\n[' \.\#\w]+)\n([^\d]+)` in Find
 5. Enter `$1$2` in Replace
 5. Click Replace All
 6. This will remove the word wrapping for long location names
+
+![Eliminate Word Wrapping](../blob/master/images/Eliminate_Word_Wrapping.png?raw=true)
+
+### Merge lines to CSV format
+
 4. Open Find & Replace (`Ctrl` + `H` in Sublime Text)
 7. Enter `(R\d{3})\n([' \.\#\-\w&]+)\n([\w& \.]+)\n([\w ]+)` in Find
 5. Enter `$1,$2,$3$4` in Replace
 5. Click Replace All
+
+![Merge lines to CSV format](../blob/master/images/Merge_Lines_To_CSV.png?raw=true)
+
+### Save and Open in spreadsheet
+
 6. This will convert the data into a csv format
 7. Save this file as `2018_FTL_Polling_Locations.csv`
 8. Open the `2018_FTL_Polling_Locations.csv` in spreadsheet editor (e.g. Libre Office Calc or Microsoft Excel)
+
+![Libre Office Calc](../blob/master/images/Libre_Calc.png?raw=true)
 
 ## Grabbing the geocodes
 
@@ -40,6 +56,9 @@
 3. Paste them into the form in the [batch geocode tool](http://www.mapdevelopers.com/batch_geocode_tool.php)
 4. Click Find Addresses
 5. Wait a minute or two
+
+![Batch Geo Tool](../blob/master/images/batch_geo_tool.png?raw=true)
+
 6. Copy all the text from that field into a new file in your text editor
 7. Open Find & Replace
 7. Enter `.*(26\.\d{4,6})[\t\s]+(-80.\d{4,6})` in Find
