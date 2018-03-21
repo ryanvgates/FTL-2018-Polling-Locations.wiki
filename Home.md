@@ -94,7 +94,10 @@
 3. Click `Color`
 4. Adjust the color and the transparency to see the polling places through the layer
 5. Click `Back`
-6. Done
+6. Click `Publish`
+7. Click `Publish`
+8. Copy the link to a new tab or window
+9. Gaze upon your work
 
 ## Future Work
 
