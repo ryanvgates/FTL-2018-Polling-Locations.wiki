@@ -16,6 +16,9 @@
 3. Enter `(\w+)\n(\w+)\n(\w+)\n(\w+)` in Find
 5. Enter `$1,$2,$3` in Replace
 5. Click Replace All
+
+![Create CSV Headers](../blob/master/images/Create_CSV_Headers.png?raw=true)
+
 6. This will create the header row
 4. Open Find & Replace (`Ctrl` + `H` in Sublime Text)
 7. Enter `(R\d{3}\n[' \.\#\w]+)\n([^\d]+)` in Find
@@ -101,7 +104,7 @@
 8. Copy the link to a new tab or window
 9. Gaze upon your work
 
-![My Alt Text](../blob/master/images/Finished.png?raw=true)
+![Finished Product](../blob/master/images/Finished.png?raw=true)
 
 ## Future Work
 
