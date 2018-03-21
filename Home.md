@@ -101,6 +101,8 @@
 8. Copy the link to a new tab or window
 9. Gaze upon your work
 
+![My Alt Text](../blob/master/images/Finished.png?raw=true)
+
 ## Future Work
 
 I just found out about a [great gis site](http://gis.fortlauderdale.gov/arcgis/rest/services) through email, but I haven't had a chance to examine it. It would be a great candidate to use in the future.
